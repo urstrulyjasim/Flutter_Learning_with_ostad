@@ -25,7 +25,7 @@ class Textfield extends StatelessWidget {
               Image.network(
                 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKOEKkkvk_9X4xnhAVgOsKtKOvJtQfp1XCgQ&s',
               ),
-              Image.asset('asset/jasim.jpg', height: 200, width: 200,),
+              Image.asset('images/jasim.jpg'),
               SizedBox(height: 20),
               TextField(
                 controller: phoneController,
@@ -81,12 +81,10 @@ class Textfield extends StatelessWidget {
                   foregroundColor: Colors.white,
                 ),
                 onPressed: () {
-                  print(phoneController.text);
-                  phoneController.clear();
-                  print(passwordController.text);
-                  passwordController.clear();
+                  Navigator.pop(context);
+                  
                 },
-                child: Text('Submit'),
+                child: Icon(Icons.arrow_back),
               ),
             ],
           ),
